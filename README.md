@@ -133,7 +133,7 @@ This tool is intended for **educational, research, and authorized digital forens
 [![Market](https://img.shields.io/badge/MARKET-VISIT-red?style=for-the-badge&logo=shopify)](https://whomrx-market.pages.dev)
 
 **If you want to donate, click on the button**<br>
-<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-NeonForensic-yellow?style=for-the-badge&logo=github"></a>
+<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Forensic-yellow?style=for-the-badge&logo=github"></a>
 
 ---
 
